@@ -1,10 +1,10 @@
-const CACHE="diviner-shell-v2";
+const CACHE="diviner-shell-v3";
 const FILES=[
- "./","./index.html","./loading.html","./play.html","./characters.html","./submit.html","./settings.html","./about.html","./404.html",
+ "./","./index.html","./loading.html","./play.html","./characters.html","./submit.html","./settings.html","./dashboard.html","./about.html","./404.html",
  "./manifest.json",
- "./css/core.css","./css/menu.css","./css/game.css","./css/about.css","./css/responsive.css",
+ "./css/core.css","./css/menu.css","./css/dashboard.css","./css/game.css","./css/about.css","./css/responsive.css",
  "./assets/branding/logo.svg","./assets/branding/favicon.svg","./assets/mascot/idle.svg","./assets/mascot/thinking.svg","./assets/mascot/fallback.svg",
- "./js/app.js","./js/loading.js","./js/pages/play.js","./js/pages/characters.js","./js/utils/character-image.js",
+ "./js/app.js","./js/loading.js","./js/pages/dashboard.js","./js/pages/play.js","./js/pages/characters.js","./js/utils/character-image.js",
  "./js/data/local-database.js","./js/engine/engine.js","./js/engine/probability.js","./js/engine/question-selector.js","./js/engine/candidate-ranking.js",
  "./data/characters.json","./data/questions.json","./data/categories.json"
 ];
