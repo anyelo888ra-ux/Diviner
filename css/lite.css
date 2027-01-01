@@ -1,0 +1,1 @@
+body[data-performance="lite"]{background:var(--bg)}body[data-performance="lite"] *{box-shadow:none!important;animation:none!important;transition:none!important;backdrop-filter:none!important}
