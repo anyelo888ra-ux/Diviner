@@ -1,0 +1,1 @@
+export { loadCharacters } from "./local-database.js";
