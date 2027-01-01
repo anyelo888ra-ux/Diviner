@@ -1,7 +1,7 @@
 # Changelog
 
 ## Unreleased
-- Expanded the starter catalogue with 18 recognizable characters and creators.
+- Expanded the starter catalogue with 19 recognizable characters and creators.
 - Added more question categories to improve candidate separation.
 - Added Wikimedia Commons image lookup with source and license attribution on guess results.
 - Added images to the character catalogue with lazy loading.
