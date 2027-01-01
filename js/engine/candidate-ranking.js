@@ -1,0 +1,2 @@
+import { scoreCandidate } from "./probability.js";
+export function rankCandidates(characters,answers){return [...characters].map(character=>({...character,confidence:scoreCandidate(character,answers)})).sort((a,b)=>b.confidence-a.confidence);}
