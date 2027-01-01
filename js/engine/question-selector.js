@@ -1,0 +1,1 @@
+export function selectBestQuestion(questions,asked,candidates=[]){const available=questions.filter(q=>!asked.includes(q.id));if(!available.length)return null;return available.map(q=>({...q,spread:new Set(candidates.map(c=>c.answers?.[q.id]).filter(v=>v!=null)).size})).sort((a,b)=>b.spread-a.spread)[0];}
