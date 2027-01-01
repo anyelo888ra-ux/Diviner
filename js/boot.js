@@ -1,0 +1,1 @@
+export async function registerServiceWorker(){if("serviceWorker" in navigator && location.protocol.startsWith("http")){try{await navigator.serviceWorker.register("./sw.js");}catch(error){console.info("Offline cache unavailable:",error);}}}
