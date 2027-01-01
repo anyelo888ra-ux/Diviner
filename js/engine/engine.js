@@ -1,0 +1,3 @@
+import { selectBestQuestion } from "./question-selector.js";
+import { rankCandidates } from "./candidate-ranking.js";
+export function createGame(characters,questions){return{characters,questions,answers:[],asked:[],next(){const remaining=rankCandidates(characters,this.answers);return{remaining,question:selectBestQuestion(questions,this.asked,remaining)};},answer(questionId,value){this.answers.push({questionId,value});this.asked.push(questionId);}};}
