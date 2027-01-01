@@ -1,0 +1,1 @@
+export const tips=["Piensa en cualquier personaje: intentaré descubrirlo.","Puedes pensar en un creador, un videojuego o un personaje original.","No todas las respuestas tienen que ser sí o no.","Si no conoces una respuesta, elige «No lo sé».","Cada partida es una nueva oportunidad para aprender."];
