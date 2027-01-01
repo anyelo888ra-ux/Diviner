@@ -1,0 +1,5 @@
+[
+ {"id":"real","text":"¿Tu personaje es una persona real?"},
+ {"id":"game","text":"¿Está relacionado con videojuegos?"},
+ {"id":"animated","text":"¿Es un personaje animado?"}
+]
