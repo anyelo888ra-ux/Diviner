@@ -1,0 +1,3 @@
+[
+ {"id":"sample-hero","name":"Héroe de prueba","category":"Videojuegos","description":"Entrada de demostración para probar el catálogo. No representa un personaje real.","answers":{"real":0,"game":1,"animated":1}}
+]
