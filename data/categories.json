@@ -1,8 +1,38 @@
 [
- {"id":"games","name":"Videojuegos"},
- {"id":"creators","name":"Creadores de contenido"},
- {"id":"animation","name":"Anime y animación"},
- {"id":"animals","name":"Animales"},
- {"id":"objects","name":"Objetos"},
- {"id":"other","name":"Otros"}
+  {
+    "id": "games",
+    "name": "Videojuegos"
+  },
+  {
+    "id": "anime",
+    "name": "Anime y manga"
+  },
+  {
+    "id": "animation",
+    "name": "Dibujos y películas animadas"
+  },
+  {
+    "id": "creators",
+    "name": "Creadores de contenido"
+  },
+  {
+    "id": "sports",
+    "name": "Deportes"
+  },
+  {
+    "id": "music",
+    "name": "Música"
+  },
+  {
+    "id": "animals",
+    "name": "Animales"
+  },
+  {
+    "id": "objects",
+    "name": "Objetos"
+  },
+  {
+    "id": "other",
+    "name": "Otros"
+  }
 ]
