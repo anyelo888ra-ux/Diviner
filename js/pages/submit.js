@@ -1,0 +1,3 @@
+import { saveLocalEntry } from "../utils/storage.js";
+const form=document.querySelector("#submit-form"),status=document.querySelector("#submit-status");
+form.addEventListener("submit",event=>{event.preventDefault();const data=Object.fromEntries(new FormData(form));const entries=JSON.parse(localStorage.getItem("diviner-submissions")||"[]");entries.push({...data,createdAt:new Date().toISOString()});saveLocalEntry("diviner-submissions",entries);status.textContent="Guardado en este navegador. No se ha enviado a internet.";form.reset();});
