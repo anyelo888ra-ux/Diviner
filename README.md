@@ -1,34 +1,47 @@
 # DIVINER
 
-A lightweight, browser-based character guessing game.
+**DIVINER** es un juego web ligero de adivinanzas. Piensa en un personaje y responde preguntas para que el motor intente descubrirlo.
 
-## Status
-Early development. This repository contains the initial static web foundation.
+## Funciones actuales
+- Catálogo inicial con personajes de videojuegos, anime, animación, creadores, deportes y música.
+- Cinco respuestas: Sí, No, Probablemente, Probablemente no y No lo sé.
+- Clasificación local de candidatos y selección de preguntas.
+- Búsqueda de imágenes relacionadas en Wikimedia Commons al mostrar una adivinanza, con enlace a la fuente y datos de licencia/autor cuando están disponibles.
+- Catálogo visual con carga diferida de imágenes.
+- Interfaz adaptable y arte SVG propio.
+- Sin cuentas ni backend: el juego básico funciona en el navegador.
 
-## Stack
-- HTML, CSS and vanilla JavaScript ES modules
-- SVG interface artwork
-- JSON starter catalogue (not a remote database)
-- LocalStorage for browser preferences and local submissions
-- Service Worker for optional offline caching
-- GitHub Pages hosting
+## Tecnologías
+- HTML, CSS y JavaScript ES modules.
+- JSON para personajes, preguntas y categorías.
+- Wikimedia Commons API para encontrar imágenes con licencias reutilizables.
+- LocalStorage para preferencias locales.
+- Service Worker para caché opcional.
+- GitHub Pages como opción de alojamiento.
 
-## Run locally
-JavaScript modules and JSON fetches require an HTTP server. With Python:
+## Ejecutar localmente
+Las peticiones fetch a JSON y los módulos JavaScript necesitan un servidor HTTP. Con Python:
 
 ```bash
 python -m http.server 8000
 ```
 
-Open http://localhost:8000.
+Abre http://localhost:8000.
 
 ## GitHub Pages
-Settings → Pages → Deploy from a branch → `main` → `/(root)`.
+En Settings → Pages, elige **Deploy from a branch**, selecciona `main` y la carpeta `/(root)`.
 
-## Planned
-Five answer choices, candidate ranking, adaptive Lite mode, local custom entries, accessible themes, offline support and moderated submissions in a future server-backed version.
+## Privacidad y recursos externos
+Las respuestas de una partida se procesan en el navegador. Al buscar una imagen, el navegador consulta Wikimedia Commons. Las imágenes pertenecen a sus respectivos autores y pueden tener licencias diferentes; abre la fuente y revisa sus condiciones antes de reutilizarlas fuera del juego.
 
-There is no online account system, backend, or remote database in this release.
+## Limitaciones conocidas
+- El catálogo y el motor todavía son una primera versión y pueden equivocarse.
+- Las imágenes dependen de la disponibilidad de Wikimedia Commons y de la conexión.
+- Las propuestas de personajes no se envían a un servidor; no hay cuentas ni moderación central.
+- La confianza mostrada es una puntuación orientativa del motor, no una probabilidad estadística calibrada.
 
-## License
-MIT — see [LICENSE](LICENSE).
+## Contribuir
+Las contribuciones deben incluir información correcta, respuestas coherentes y una fuente de imagen con licencia verificable. Consulta [CONTRIBUTING.md](CONTRIBUTING.md).
+
+## Licencia
+MIT. Consulta [LICENSE](LICENSE).
