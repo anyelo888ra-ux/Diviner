@@ -45,3 +45,10 @@ Las contribuciones deben incluir información correcta, respuestas coherentes y 
 
 ## Licencia
 MIT. Consulta [LICENSE](LICENSE).
+
+## Progreso local (sin backend)
+- Panel personal con partidas, aciertos y precisión.
+- Colección de personajes acertados y cinco logros locales.
+- Reto diario que se completa al acertar una partida durante el día.
+- Todo se guarda en LocalStorage: no se crea una cuenta ni se envían estadísticas a un servidor.
+- No existe todavía leaderboard global, ELO sincronizado, login ni IA conectada.
