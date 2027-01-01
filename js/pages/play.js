@@ -1,0 +1,9 @@
+import { loadCharacters,loadQuestions } from "../data/local-database.js";
+import { createGame } from "../engine/engine.js";
+const q=document.querySelector("#question"),counter=document.querySelector("#counter"),message=document.querySelector("#game-message"),answers=document.querySelector("#answers");let game,index=0;
+const labels={yes:"Sí",no:"No",probably:"Probablemente",probably_not:"Probablemente no",unknown:"No lo sé"};
+async function start(){const [characters,questions]=await Promise.all([loadCharacters(),loadQuestions()]);game=createGame(characters,questions);index=0;render();}
+function render(){const state=game.next();if(!state.question||index>=10){const best=state.remaining[0];q.textContent=best?"¿Estás pensando en "+best.name+"?":"¡Todavía no puedo descubrirlo!";message.textContent=best?"Coincidencia aproximada: "+Math.round(best.confidence*100)+"%.":"Prueba otra partida cuando el catálogo crezca.";answers.innerHTML='<button id="again">Jugar otra vez</button>';document.querySelector("#again").onclick=start;return;}counter.textContent="Pregunta "+(index+1);q.textContent=state.question.text;answers.innerHTML=Object.entries(labels).map(([key,label])=>'<button data-answer="'+key+'">'+label+'</button>').join("");}
+answers.addEventListener("click",event=>{const button=event.target.closest("[data-answer]");if(!button)return;const current=game.next().question;if(!current)return;game.answer(current.id,button.dataset.answer);index++;render();});
+document.querySelector("#restart").addEventListener("click",start);
+start().catch(error=>{q.textContent="No se pudo cargar el juego";message.textContent=error.message;});
