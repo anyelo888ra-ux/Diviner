@@ -1,0 +1,3 @@
+import { getSetting } from "./utils/storage.js";
+export function detectDivinerMode(){const memory=navigator.deviceMemory||4;const cores=navigator.hardwareConcurrency||2;const reduced=matchMedia("(prefers-reduced-motion: reduce)").matches;let score=0;if(memory>=8)score+=2;else if(memory<=2)score-=2;if(cores>=8)score+=2;else if(cores<=2)score-=2;if(reduced)score-=1;return score>=3?"modern":score<=-1?"lite":"balanced";}
+export function initAdaptiveEngine(){const selected=getSetting("performance","auto");const mode=selected==="auto"?detectDivinerMode():selected;document.body.dataset.performance=mode;document.body.dataset.theme=getSetting("theme","modern");return mode;}
