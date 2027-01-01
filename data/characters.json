@@ -1,3 +1,401 @@
 [
- {"id":"sample-hero","name":"Héroe de prueba","category":"Videojuegos","description":"Entrada de demostración para probar el catálogo. No representa un personaje real.","answers":{"real":0,"game":1,"animated":1}}
+  {
+    "id": "mario",
+    "name": "Mario",
+    "category": "Videojuegos",
+    "description": "El fontanero aventurero de la saga Super Mario.",
+    "imageHint": "Mario Nintendo video game character",
+    "answers": {
+      "real": 0,
+      "game": 1,
+      "animated": 1,
+      "creator": 0,
+      "anime": 0,
+      "nintendo": 1,
+      "platformer": 1,
+      "animal": 0,
+      "yellow": 0,
+      "blue": 0,
+      "minecraft": 0,
+      "plumber": 1
+    }
+  },
+  {
+    "id": "sonic",
+    "name": "Sonic",
+    "category": "Videojuegos",
+    "description": "El veloz erizo azul de SEGA.",
+    "imageHint": "Sonic the Hedgehog character",
+    "answers": {
+      "real": 0,
+      "game": 1,
+      "animated": 1,
+      "creator": 0,
+      "anime": 0,
+      "nintendo": 0,
+      "platformer": 1,
+      "animal": 1,
+      "yellow": 0,
+      "blue": 1,
+      "minecraft": 0,
+      "plumber": 0
+    }
+  },
+  {
+    "id": "steve",
+    "name": "Steve",
+    "category": "Videojuegos",
+    "description": "Uno de los personajes jugables más conocidos de Minecraft.",
+    "imageHint": "Steve Minecraft character",
+    "answers": {
+      "real": 0,
+      "game": 1,
+      "animated": 1,
+      "creator": 0,
+      "anime": 0,
+      "nintendo": 0,
+      "platformer": 0,
+      "animal": 0,
+      "yellow": 0,
+      "blue": 0,
+      "minecraft": 1,
+      "plumber": 0
+    }
+  },
+  {
+    "id": "pikachu",
+    "name": "Pikachu",
+    "category": "Videojuegos y anime",
+    "description": "El Pokémon eléctrico compañero de Ash en el anime.",
+    "imageHint": "Pikachu Pokemon official character",
+    "answers": {
+      "real": 0,
+      "game": 1,
+      "animated": 1,
+      "creator": 0,
+      "anime": 1,
+      "nintendo": 1,
+      "platformer": 0,
+      "animal": 1,
+      "yellow": 1,
+      "blue": 0,
+      "minecraft": 0,
+      "plumber": 0
+    }
+  },
+  {
+    "id": "link",
+    "name": "Link",
+    "category": "Videojuegos",
+    "description": "El héroe de la saga The Legend of Zelda.",
+    "imageHint": "Link The Legend of Zelda character",
+    "answers": {
+      "real": 0,
+      "game": 1,
+      "animated": 1,
+      "creator": 0,
+      "anime": 0,
+      "nintendo": 1,
+      "platformer": 0,
+      "animal": 0,
+      "yellow": 0,
+      "blue": 0,
+      "minecraft": 0,
+      "plumber": 0
+    }
+  },
+  {
+    "id": "kirby",
+    "name": "Kirby",
+    "category": "Videojuegos",
+    "description": "El pequeño héroe rosa capaz de copiar habilidades.",
+    "imageHint": "Kirby Nintendo character",
+    "answers": {
+      "real": 0,
+      "game": 1,
+      "animated": 1,
+      "creator": 0,
+      "anime": 0,
+      "nintendo": 1,
+      "platformer": 1,
+      "animal": 0,
+      "yellow": 0,
+      "blue": 0,
+      "minecraft": 0,
+      "plumber": 0
+    }
+  },
+  {
+    "id": "pacman",
+    "name": "Pac-Man",
+    "category": "Videojuegos",
+    "description": "El clásico personaje amarillo de los laberintos arcade.",
+    "imageHint": "Pac-Man video game character",
+    "answers": {
+      "real": 0,
+      "game": 1,
+      "animated": 1,
+      "creator": 0,
+      "anime": 0,
+      "nintendo": 0,
+      "platformer": 0,
+      "animal": 0,
+      "yellow": 1,
+      "blue": 0,
+      "minecraft": 0,
+      "plumber": 0
+    }
+  },
+  {
+    "id": "master-chief",
+    "name": "Master Chief",
+    "category": "Videojuegos",
+    "description": "El supersoldado protagonista de Halo.",
+    "imageHint": "Master Chief Halo character",
+    "answers": {
+      "real": 0,
+      "game": 1,
+      "animated": 0,
+      "creator": 0,
+      "anime": 0,
+      "nintendo": 0,
+      "platformer": 0,
+      "animal": 0,
+      "yellow": 0,
+      "blue": 0,
+      "minecraft": 0,
+      "plumber": 0
+    }
+  },
+  {
+    "id": "minecraft-creeper",
+    "name": "Creeper",
+    "category": "Videojuegos",
+    "description": "La criatura explosiva verde de Minecraft.",
+    "imageHint": "Minecraft Creeper mob",
+    "answers": {
+      "real": 0,
+      "game": 1,
+      "animated": 1,
+      "creator": 0,
+      "anime": 0,
+      "nintendo": 0,
+      "platformer": 0,
+      "animal": 0,
+      "yellow": 0,
+      "blue": 0,
+      "minecraft": 1,
+      "plumber": 0
+    }
+  },
+  {
+    "id": "goku",
+    "name": "Goku",
+    "category": "Anime",
+    "description": "El guerrero saiyajin protagonista de Dragon Ball.",
+    "imageHint": "Son Goku Dragon Ball character",
+    "answers": {
+      "real": 0,
+      "game": 0,
+      "animated": 1,
+      "creator": 0,
+      "anime": 1,
+      "nintendo": 0,
+      "platformer": 0,
+      "animal": 0,
+      "yellow": 0,
+      "blue": 0,
+      "minecraft": 0,
+      "plumber": 0
+    }
+  },
+  {
+    "id": "naruto",
+    "name": "Naruto Uzumaki",
+    "category": "Anime",
+    "description": "El ninja protagonista de Naruto.",
+    "imageHint": "Naruto Uzumaki character",
+    "answers": {
+      "real": 0,
+      "game": 0,
+      "animated": 1,
+      "creator": 0,
+      "anime": 1,
+      "nintendo": 0,
+      "platformer": 0,
+      "animal": 0,
+      "yellow": 0,
+      "blue": 0,
+      "minecraft": 0,
+      "plumber": 0
+    }
+  },
+  {
+    "id": "luffy",
+    "name": "Monkey D. Luffy",
+    "category": "Anime",
+    "description": "El capitán de los Sombrero de Paja en One Piece.",
+    "imageHint": "Monkey D Luffy One Piece character",
+    "answers": {
+      "real": 0,
+      "game": 0,
+      "animated": 1,
+      "creator": 0,
+      "anime": 1,
+      "nintendo": 0,
+      "platformer": 0,
+      "animal": 0,
+      "yellow": 0,
+      "blue": 0,
+      "minecraft": 0,
+      "plumber": 0
+    }
+  },
+  {
+    "id": "spongebob",
+    "name": "Bob Esponja",
+    "category": "Dibujos animados",
+    "description": "Una esponja marina que vive en Fondo de Bikini.",
+    "imageHint": "SpongeBob SquarePants character",
+    "answers": {
+      "real": 0,
+      "game": 0,
+      "animated": 1,
+      "creator": 0,
+      "anime": 0,
+      "nintendo": 0,
+      "platformer": 0,
+      "animal": 1,
+      "yellow": 1,
+      "blue": 0,
+      "minecraft": 0,
+      "plumber": 0
+    }
+  },
+  {
+    "id": "shrek",
+    "name": "Shrek",
+    "category": "Películas animadas",
+    "description": "El ogro protagonista de la saga Shrek.",
+    "imageHint": "Shrek DreamWorks character",
+    "answers": {
+      "real": 0,
+      "game": 0,
+      "animated": 1,
+      "creator": 0,
+      "anime": 0,
+      "nintendo": 0,
+      "platformer": 0,
+      "animal": 0,
+      "yellow": 0,
+      "blue": 0,
+      "minecraft": 0,
+      "plumber": 0
+    }
+  },
+  {
+    "id": "mickey",
+    "name": "Mickey Mouse",
+    "category": "Dibujos animados",
+    "description": "El famoso ratón creado por Walt Disney.",
+    "imageHint": "Mickey Mouse character",
+    "answers": {
+      "real": 0,
+      "game": 0,
+      "animated": 1,
+      "creator": 0,
+      "anime": 0,
+      "nintendo": 0,
+      "platformer": 0,
+      "animal": 1,
+      "yellow": 0,
+      "blue": 0,
+      "minecraft": 0,
+      "plumber": 0
+    }
+  },
+  {
+    "id": "mrbeast",
+    "name": "MrBeast",
+    "category": "Creadores de contenido",
+    "description": "Creador de vídeos y retos conocido por sus grandes producciones.",
+    "imageHint": "MrBeast Jimmy Donaldson portrait",
+    "answers": {
+      "real": 1,
+      "game": 0,
+      "animated": 0,
+      "creator": 1,
+      "anime": 0,
+      "nintendo": 0,
+      "platformer": 0,
+      "animal": 0,
+      "yellow": 0,
+      "blue": 0,
+      "minecraft": 0,
+      "plumber": 0
+    }
+  },
+  {
+    "id": "ibai",
+    "name": "Ibai Llanos",
+    "category": "Creadores de contenido",
+    "description": "Streamer y creador de contenido español.",
+    "imageHint": "Ibai Llanos portrait",
+    "answers": {
+      "real": 1,
+      "game": 0,
+      "animated": 0,
+      "creator": 1,
+      "anime": 0,
+      "nintendo": 0,
+      "platformer": 0,
+      "animal": 0,
+      "yellow": 0,
+      "blue": 0,
+      "minecraft": 0,
+      "plumber": 0
+    }
+  },
+  {
+    "id": "cristiano",
+    "name": "Cristiano Ronaldo",
+    "category": "Deportes",
+    "description": "Futbolista portugués conocido internacionalmente.",
+    "imageHint": "Cristiano Ronaldo portrait",
+    "answers": {
+      "real": 1,
+      "game": 0,
+      "animated": 0,
+      "creator": 0,
+      "anime": 0,
+      "nintendo": 0,
+      "platformer": 0,
+      "animal": 0,
+      "yellow": 0,
+      "blue": 0,
+      "minecraft": 0,
+      "plumber": 0
+    }
+  },
+  {
+    "id": "taylor-swift",
+    "name": "Taylor Swift",
+    "category": "Música",
+    "description": "Cantautora estadounidense.",
+    "imageHint": "Taylor Swift portrait",
+    "answers": {
+      "real": 1,
+      "game": 0,
+      "animated": 0,
+      "creator": 0,
+      "anime": 0,
+      "nintendo": 0,
+      "platformer": 0,
+      "animal": 0,
+      "yellow": 0,
+      "blue": 0,
+      "minecraft": 0,
+      "plumber": 0
+    }
+  }
 ]
