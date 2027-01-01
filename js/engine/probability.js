@@ -1,0 +1,2 @@
+export function answerWeight(value){return({yes:1,no:0,probably:.75,probably_not:.25,unknown:.5})[value]??.5;}
+export function scoreCandidate(character,answers){let score=0,total=0;for(const answer of answers){const expected=character.answers?.[answer.questionId];if(expected==null||answer.value==="unknown")continue;score+=1-Math.abs(expected-answerWeight(answer.value));total++;}return total?score/total:0.5;}
