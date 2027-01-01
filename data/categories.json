@@ -1,0 +1,8 @@
+[
+ {"id":"games","name":"Videojuegos"},
+ {"id":"creators","name":"Creadores de contenido"},
+ {"id":"animation","name":"Anime y animación"},
+ {"id":"animals","name":"Animales"},
+ {"id":"objects","name":"Objetos"},
+ {"id":"other","name":"Otros"}
+]
