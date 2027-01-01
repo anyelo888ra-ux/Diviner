@@ -1,0 +1,4 @@
+let cache=null;
+export async function loadCharacters(){if(cache)return cache;const response=await fetch("./data/characters.json");if(!response.ok)throw new Error("No se pudo cargar characters.json");cache=await response.json();return cache;}
+export async function loadQuestions(){const response=await fetch("./data/questions.json");if(!response.ok)throw new Error("No se pudo cargar questions.json");return response.json();}
+export async function loadCategories(){const response=await fetch("./data/categories.json");if(!response.ok)throw new Error("No se pudo cargar categories.json");return response.json();}
